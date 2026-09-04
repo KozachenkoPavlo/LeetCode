@@ -5,6 +5,7 @@ class Solution:
     # Time: O(N)
     # Space: O(N)
     # N - Nodes
+    # TODO: Figure out how this code works
     def findRedundantConnection(self, edges: List[List[int]]) -> List[int]:
         n = len(edges)
         parents = [i for i in range(n + 1)]
