@@ -1,5 +1,9 @@
+from functools import cache
+
+
 class Solution:
     def numDecodings(self, s: str) -> int:
+        @cache
         def dfs(i: int) -> int:
             if i >= len(s):
                 return 1
