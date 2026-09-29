@@ -1,0 +1,5 @@
+tags = [
+    "Array",
+    "Sorting",
+    "Quicksort",
+]
